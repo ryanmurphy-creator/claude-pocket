@@ -1,0 +1,15 @@
+{
+  "name": "claude-pocket",
+  "version": "1.0.0",
+  "description": "A Pocket clone - save and read articles later",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "start": "npm run start:backend & npm run start:frontend",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": ["pocket", "read-later", "articles"],
+  "author": "Ryan Murphy",
+  "license": "MIT"
+}

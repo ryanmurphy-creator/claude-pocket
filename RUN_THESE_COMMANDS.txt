@@ -1,0 +1,53 @@
+Copy and paste these commands into your Terminal ONE AT A TIME:
+
+====== STEP 1: Install Backend (Fixed Version) ======
+
+cd "/Users/ryanmurphy/Desktop/Claude Code/Claude Pocket/backend"
+rm -rf node_modules
+npm install
+
+(Wait for this to finish - should take about 30 seconds)
+
+
+====== STEP 2: Start Backend Server ======
+
+npm start
+
+(You should see: "Claude Pocket backend running on port 3001")
+(KEEP THIS TERMINAL WINDOW OPEN!)
+
+
+====== STEP 3: Open a NEW Terminal Window ======
+
+Press Cmd+N to open a new Terminal window, then run:
+
+cd "/Users/ryanmurphy/Desktop/Claude Code/Claude Pocket/frontend"
+npm run dev
+
+(You should see: "Local: http://localhost:3000/")
+(KEEP THIS TERMINAL WINDOW OPEN TOO!)
+
+
+====== STEP 4: Open Your Browser ======
+
+Open Chrome or Safari and go to:
+
+http://localhost:3000
+
+
+====== STEP 5: Try It Out! ======
+
+1. Copy any article URL (like from New York Times)
+2. Paste it in the input at the top
+3. Click "Save"
+4. Wait a few seconds
+5. Your article should appear!
+6. Click it to read
+
+====== Done! ======
+
+You now have Claude Pocket running!
+
+To stop the servers: Press Ctrl+C in each Terminal window
+
+To start again later: Run Step 2 and Step 3 again

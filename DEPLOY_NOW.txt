@@ -1,0 +1,116 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║                   DEPLOY CLAUDE POCKET NOW!                       ║
+║                     (Copy & Paste These)                          ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+📋 WHAT YOU NEED:
+   • GitHub account (free)
+   • Railway account (free)
+   • Vercel account (free)
+
+⏱️  TIME: 15-20 minutes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1: PUSH TO GITHUB (5 min)
+
+cd "/Users/ryanmurphy/Desktop/Claude Code/Claude Pocket"
+git init
+git add .
+git commit -m "Initial commit"
+
+→ Now go to github.com and create a new repository named "claude-pocket"
+→ Then run (replace YOUR-USERNAME):
+
+git remote add origin https://github.com/YOUR-USERNAME/claude-pocket.git
+git branch -M main
+git push -u origin main
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 2: DEPLOY BACKEND (5 min)
+
+1. Go to: https://railway.app
+2. Click "New Project" > "Deploy from GitHub"
+3. Select your claude-pocket repo
+4. Wait for deploy
+5. Settings > Generate Domain
+6. SAVE YOUR URL: _________________________________
+
+Test: Visit YOUR-URL/health (should show {"status":"ok"})
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 3: CONFIGURE FRONTEND (2 min)
+
+cd frontend
+echo "VITE_API_URL=YOUR-RAILWAY-URL" > .env.production
+
+(Replace YOUR-RAILWAY-URL with the URL from Step 2!)
+
+git add .env.production
+git commit -m "Add production API"
+git push
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 4: DEPLOY FRONTEND (5 min)
+
+1. Go to: https://vercel.com
+2. Click "Add New" > "Project"
+3. Import your claude-pocket repo
+4. Click "Deploy"
+5. Wait for deploy
+6. SAVE YOUR URL: _________________________________
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 5: TEST IT! (2 min)
+
+1. Visit your Vercel URL
+2. Paste an article URL
+3. Click "Save"
+4. Article should appear!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 6: UPDATE EXTENSION (1 min)
+
+1. Click extension icon
+2. Set API URL to: YOUR-RAILWAY-URL
+3. Save
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 7: INSTALL ON PHONE (2 min)
+
+iPhone/iPad:
+1. Open Safari
+2. Go to your Vercel URL
+3. Tap Share > "Add to Home Screen"
+4. Done!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ YOU'RE DONE!
+
+Your app is now:
+  • Live on the internet
+  • Accessible from anywhere
+  • Syncing across all devices
+  • Running 24/7
+  • Completely FREE
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 MORE HELP:
+  • DEPLOY_QUICK_START.md - Detailed 15-min guide
+  • DEPLOYMENT_GUIDE.md - Complete guide with troubleshooting
+  • DEPLOYMENT_CHECKLIST.md - Track your progress
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+NEED HELP?
+  Check the troubleshooting sections in the guides above!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
